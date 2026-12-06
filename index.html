@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <a href="portal.html">Client Portal</a>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ramiro Oroya | FinOps & Accounting Automation</title>
@@ -22,7 +21,36 @@
       line-height: 1.6;
     }
     .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
-    header { padding: 80px 0 60px; border-bottom: 1px solid #334155; }
+    nav {
+      padding: 20px 0;
+      border-bottom: 1px solid #1e293b;
+    }
+    .nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid var(--accent);
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: all 0.2s;
+    }
+    .nav-link:hover {
+      background: var(--accent);
+      color: #0f172a;
+    }
+    header { padding: 72px 0 60px; border-bottom: 1px solid #334155; }
     .tag {
       display: inline-block;
       color: var(--accent);
@@ -62,6 +90,13 @@
   </style>
 </head>
 <body>
+
+  <nav>
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">ram&amp;beat</a>
+      <a href="portal.html" class="nav-link">Client Portal</a>
+    </div>
+  </nav>
 
   <header>
     <div class="container">
