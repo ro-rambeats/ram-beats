@@ -111,7 +111,7 @@
       border-radius: 50%;
     }
     h1 {
-      font-size: 2.9rem;
+      font-size: 2.85rem;
       line-height: 1.12;
       letter-spacing: -0.03em;
       color: var(--dark);
@@ -287,7 +287,7 @@
     .callout h3 { font-size: 1.15rem; margin-bottom: 8px; color: var(--dark); }
     .callout p { color: var(--muted); font-size: 0.95rem; }
 
-    /* Dark CTA Section */
+    /* Dark CTA Section with Photo */
     .cta-box {
       background: var(--dark);
       color: #ffffff;
@@ -295,8 +295,17 @@
       padding: 56px 40px;
       text-align: center;
     }
+    .profile-photo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #10b981;
+      margin-bottom: 20px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
     .cta-box h2 { color: #ffffff; margin-bottom: 14px; }
-    .cta-box p { color: #a1a1aa; max-width: 600px; margin: 0 auto 30px; font-size: 1.05rem; }
+    .cta-box p { color: #a1a1aa; max-width: 600px; margin: 0 auto 30px; font-size: 1.03rem; }
     .btn-light {
       display: inline-block;
       background: #10b981;
@@ -324,6 +333,7 @@
       .hero-grid { grid-template-columns: 1fr; }
       h1 { font-size: 2.2rem; }
       .brand { font-size: 1.35rem; }
+      .cta-box { padding: 44px 24px; }
     }
   </style>
 </head>
@@ -343,12 +353,12 @@
     <div class="container hero-grid">
       <div>
         <div class="badge"><span class="dot"></span> <span data-i18n="badge">FinOps &amp; Accounting Automation</span></div>
-        <h1 data-i18n="heroTitle">Replace manual accounting work with private, custom automation.</h1>
+        <h1 data-i18n="heroTitle">Set clear accounting standards first. Then automate the workflow.</h1>
         <p class="subtitle" data-i18n="heroSubtitle">
-          I build private, custom back-office systems inside your existing Restaurant365, QuickBooks Online, and Google Workspace environments—turning messy inputs into audit-ready financials without adding headcount.
+          I design standardized, private back-office workflows inside your existing Restaurant365, QuickBooks Online, and Google Workspace environments—eliminating manual data entry and human dependency without fragile third-party bloat.
         </p>
         <div class="btn-group">
-          <a href="#contact" class="btn-primary" data-i18n="heroCta1">Book a 15-Min Workflow Audit</a>
+          <a href="https://calendar.app.google/5g8JGTSA6tdx5bPD7" target="_blank" rel="noopener noreferrer" class="btn-primary" data-i18n="heroCta1">Book a 15-Min Scope Call</a>
           <a href="#systems" class="btn-secondary" data-i18n="heroCta2">See My Outputs</a>
         </div>
       </div>
@@ -364,7 +374,7 @@
         </div>
         <div class="arrow">↓</div>
         <div class="step-box">
-          <div class="step-label" data-i18n="step2Label">02 / Private Automation Engine</div>
+          <div class="step-label" data-i18n="step2Label">02 / Standards &amp; Automation</div>
           <div class="step-text" data-i18n="step2Text">Standardized COA · Validation Rules · Automated Workflows</div>
         </div>
         <div class="arrow">↓</div>
@@ -404,7 +414,7 @@
       <div class="section-eyebrow" data-i18n="sysEyebrow">Proven Outputs</div>
       <h2 data-i18n="sysTitle">Operational &amp; financial workflows I automate</h2>
       <p class="section-desc" data-i18n="sysDesc">
-        Designed for multi-location hospitality groups and growing companies that want accurate numbers, clean data masters, and lower back-office payroll costs.
+        Built for multi-location hospitality groups and growing companies that want reliable standards, clean data masters, and lower back-office payroll costs.
       </p>
 
       <div class="grid-3">
@@ -456,14 +466,14 @@
       <div class="section-eyebrow" data-i18n="procEyebrow">Engagement Model</div>
       <h2 data-i18n="procTitle">Built on clean standards, not fragile hacks</h2>
       <p class="section-desc" data-i18n="procDesc">
-        Automating a broken Chart of Accounts only creates errors faster. Every engagement follows a structured 2-phase delivery.
+        Automating a broken Chart of Accounts only creates errors faster. Every engagement follows a structured 2-phase delivery aligned with your business goals.
       </p>
 
       <div class="grid-2">
         <div class="card" style="background: var(--bg);">
           <span class="card-tag mono" data-i18n="p1Tag">PHASE 01 · HOURLY</span>
           <h3 data-i18n="p1Title">Standardization &amp; Data Cleanup</h3>
-          <p data-i18n="p1Desc">Before automating, we fix the accounting foundation so your workflows never break.</p>
+          <p data-i18n="p1Desc">Before automating, we establish the accounting foundation so your workflows never break.</p>
           <ul>
             <li data-i18n="p1Li1">Chart of Accounts (COA) audit &amp; cleanup</li>
             <li data-i18n="p1Li2">Third-party vendor &amp; file input standards</li>
@@ -474,7 +484,7 @@
         <div class="card" style="background: var(--bg);">
           <span class="card-tag mono" data-i18n="p2Tag">PHASE 02 · FIXED FEE</span>
           <h3 data-i18n="p2Title">Private Automation Build &amp; Training</h3>
-          <p data-i18n="p2Desc">I deploy your private automation suite inside your own Workspace—no recurring SaaS bloat.</p>
+          <p data-i18n="p2Desc">I deploy your private automation suite inside your own Workspace—adapted to your goals, with zero recurring SaaS lock-in.</p>
           <ul>
             <li data-i18n="p2Li1">End-to-end deployment in under 30 days</li>
             <li data-i18n="p2Li2">Hands-on training for your internal team</li>
@@ -488,11 +498,12 @@
   <section id="contact">
     <div class="container">
       <div class="cta-box">
-        <h2 data-i18n="ctaTitle">Ready to stop paying for manual data entry?</h2>
+        <img src="ramiro.jpg" alt="Ramiro Oroya" class="profile-photo" />
+        <h2 data-i18n="ctaTitle">Let's align on your workflow scope.</h2>
         <p data-i18n="ctaDesc">
-          Experienced across US multi-location hospitality (15+ locations, 10+ monthly QuickBooks implementations) and enterprise cost analysis. Let's review your workflows in 15 minutes.
+          Experienced across US multi-location hospitality (15+ locations, 10+ monthly QuickBooks implementations) and enterprise cost analysis. Book a 15-minute scope call to review your current environment and define next steps.
         </p>
-        <a href="mailto:ri.oroya@gmail.com?subject=15-Min%20Workflow%20Audit" class="btn-light" data-i18n="ctaBtn">Schedule Your Workflow Audit</a>
+        <a href="https://calendar.app.google/5g8JGTSA6tdx5bPD7" target="_blank" rel="noopener noreferrer" class="btn-light" data-i18n="ctaBtn">Schedule a 15-Min Scope Call</a>
       </div>
     </div>
   </section>
@@ -507,15 +518,15 @@
     const translations = {
       en: {
         badge: "FinOps & Accounting Automation",
-        heroTitle: "Replace manual accounting work with private, custom automation.",
-        heroSubtitle: "I build private, custom back-office systems inside your existing Restaurant365, QuickBooks Online, and Google Workspace environments—turning messy inputs into audit-ready financials without adding headcount.",
-        heroCta1: "Book a 15-Min Workflow Audit",
+        heroTitle: "Set clear accounting standards first. Then automate the workflow.",
+        heroSubtitle: "I design standardized, private back-office workflows inside your existing Restaurant365, QuickBooks Online, and Google Workspace environments—eliminating manual data entry and human dependency without fragile third-party bloat.",
+        heroCta1: "Book a 15-Min Scope Call",
         heroCta2: "See My Outputs",
         pipeHeader: "PRIVATE WORKFLOW ENGINE",
         pipeStatus: "● ACTIVE",
         step1Label: "01 / Raw Inputs",
         step1Text: "AP Invoices · POS Sales · Payroll · Historical Financials",
-        step2Label: "02 / Private Automation Engine",
+        step2Label: "02 / Standards & Automation",
         step2Text: "Standardized COA · Validation Rules · Automated Workflows",
         step3Label: "03 / Audit-Ready Outputs",
         step3Text: "Weekly Prime Cost P&L · Actual vs. Theoretical Budgets · Monthly Financials · Clean QBO & R365",
@@ -524,7 +535,7 @@
         envTitle: "Environments I Operate In",
         sysEyebrow: "Proven Outputs",
         sysTitle: "Operational & financial workflows I automate",
-        sysDesc: "Designed for multi-location hospitality groups and growing companies that want accurate numbers, clean data masters, and lower back-office payroll costs.",
+        sysDesc: "Built for multi-location hospitality groups and growing companies that want reliable standards, clean data masters, and lower back-office payroll costs.",
         c1Tag: "AP & Inventory Masters",
         c1Title: "AP Invoices & Data Architecture",
         c1Desc: "Eliminate manual invoice entry and inconsistent inventory databases across locations.",
@@ -547,34 +558,34 @@
         calloutDesc: "Generic AI chats rely on outdated training data and guess when they shouldn't. My private systems run deterministic rules directly against your live accounting and Workspace environment—so when regulations or workflows change, hundreds of records and tasks update in minutes with zero hallucinations.",
         procEyebrow: "Engagement Model",
         procTitle: "Built on clean standards, not fragile hacks",
-        procDesc: "Automating a broken Chart of Accounts only creates errors faster. Every engagement follows a structured 2-phase delivery.",
+        procDesc: "Automating a broken Chart of Accounts only creates errors faster. Every engagement follows a structured 2-phase delivery aligned with your business goals.",
         p1Tag: "PHASE 01 · HOURLY",
         p1Title: "Standardization & Data Cleanup",
-        p1Desc: "Before automating, we fix the accounting foundation so your workflows never break.",
+        p1Desc: "Before automating, we establish the accounting foundation so your workflows never break.",
         p1Li1: "Chart of Accounts (COA) audit & cleanup",
         p1Li2: "Third-party vendor & file input standards",
         p1Li3: "Complete workflow bottleneck map",
         p2Tag: "PHASE 02 · FIXED FEE",
         p2Title: "Private Automation Build & Training",
-        p2Desc: "I deploy your private automation suite inside your own Workspace—no recurring SaaS bloat.",
+        p2Desc: "I deploy your private automation suite inside your own Workspace—adapted to your goals, with zero recurring SaaS lock-in.",
         p2Li1: "End-to-end deployment in under 30 days",
         p2Li2: "Hands-on training for your internal team",
         p2Li3: "Optional ongoing maintenance & structural updates",
-        ctaTitle: "Ready to stop paying for manual data entry?",
-        ctaDesc: "Experienced across US multi-location hospitality (15+ locations, 10+ monthly QuickBooks implementations) and enterprise cost analysis. Let's review your workflows in 15 minutes.",
-        ctaBtn: "Schedule Your Workflow Audit"
+        ctaTitle: "Let's align on your workflow scope.",
+        ctaDesc: "Experienced across US multi-location hospitality (15+ locations, 10+ monthly QuickBooks implementations) and enterprise cost analysis. Book a 15-minute scope call to review your current environment and define next steps.",
+        ctaBtn: "Schedule a 15-Min Scope Call"
       },
       es: {
         badge: "FinOps y Automatización Contable",
-        heroTitle: "Reemplaza el trabajo contable manual con automatización privada a medida.",
-        heroSubtitle: "Construyo sistemas privados de back-office dentro de tus entornos actuales de Restaurant365, QuickBooks Online y Google Workspace—transformando datos desordenados en estados financieros listos para auditoría sin aumentar planilla.",
-        heroCta1: "Agendar Auditoría de 15 Min",
+        heroTitle: "Primero definimos estándares contables claros. Luego automatizamos el flujo.",
+        heroSubtitle: "Diseño flujos de back-office estandarizados y privados dentro de tus entornos actuales de Restaurant365, QuickBooks Online y Google Workspace—eliminando la digitación manual y la dependencia humana sin software de terceros.",
+        heroCta1: "Agendar Llamada de Alcance (15 min)",
         heroCta2: "Ver Resultados",
         pipeHeader: "MOTOR DE FLUJOS PRIVADO",
         pipeStatus: "● ACTIVO",
         step1Label: "01 / Entradas en Crudo",
         step1Text: "Facturas AP · Ventas POS · Planilla · Históricos Financieros",
-        step2Label: "02 / Motor Privado de Automatización",
+        step2Label: "02 / Estándares y Automatización",
         step2Text: "Plan de Cuentas Estándar · Reglas de Validación · Flujos Automatizados",
         step3Label: "03 / Entregables Listos para Auditoría",
         step3Text: "P&L Semanal (Prime Cost) · Presupuesto Real vs. Teórico · Estados Mensuales · QBO y R365 Limpios",
@@ -583,7 +594,7 @@
         envTitle: "Entornos en los que Opero",
         sysEyebrow: "Resultados Comprobados",
         sysTitle: "Flujos operativos y financieros que automatizo",
-        sysDesc: "Diseñado para grupos de hospitalidad multi-local y empresas en crecimiento que buscan números precisos, maestros de datos limpios y menores costos de back-office.",
+        sysDesc: "Diseñado para grupos de hospitalidad multi-local y empresas en crecimiento que buscan estándares sólidos, maestros de datos limpios y menores costos de back-office.",
         c1Tag: "AP y Maestros de Inventario",
         c1Title: "Facturas AP y Arquitectura de Datos",
         c1Desc: "Elimina el registro manual de facturas y las bases de inventario inconsistentes entre locales.",
@@ -606,22 +617,22 @@
         calloutDesc: "Los chats de IA genéricos dependen de datos desactualizados y adivinan cuando no deberían. Mis sistemas privados ejecutan reglas determinísticas directamente sobre tu entorno contable y Workspace—así, cuando cambia una norma o flujo, cientos de registros y tareas se actualizan en minutos sin alucinaciones.",
         procEyebrow: "Modelo de Trabajo",
         procTitle: "Construido sobre estándares limpios, no parches frágiles",
-        procDesc: "Automatizar un Plan de Cuentas desordenado solo genera errores más rápido. Cada proyecto sigue una entrega estructurada en 2 fases.",
+        procDesc: "Automatizar un Plan de Cuentas desordenado solo genera errores más rápido. Cada proyecto sigue una entrega estructurada en 2 fases alineada a tus objetivos.",
         p1Tag: "FASE 01 · POR HORA",
         p1Title: "Estandarización y Limpieza de Datos",
-        p1Desc: "Antes de automatizar, ordenamos la base contable para que tus flujos nunca fallen.",
+        p1Desc: "Antes de automatizar, establecemos la base contable para que tus flujos nunca fallen.",
         p1Li1: "Auditoría y limpieza del Plan de Cuentas (COA)",
         p1Li2: "Estándares de entrada para terceros y proveedores",
         p1Li3: "Mapa completo de cuellos de botella operativos",
         p2Tag: "FASE 02 · TARIFA FIJA",
         p2Title: "Implementación Privada y Capacitación",
-        p2Desc: "Despliego tu suite de automatización privada dentro de tu propio Workspace—sin pagos mensuales inflados.",
+        p2Desc: "Despliego tu suite de automatización privada dentro de tu propio Workspace—adaptada a tus metas y sin pagos mensuales inflados.",
         p2Li1: "Despliegue completo en menos de 30 días",
         p2Li2: "Capacitación práctica para tu equipo interno",
         p2Li3: "Mantenimiento y ajustes estructurales opcionales",
-        ctaTitle: "¿Listo para dejar de pagar por digitación manual?",
-        ctaDesc: "Experiencia en hospitalidad multi-local en EE. UU. (15+ locales, 10+ implementaciones mensuales de QuickBooks) y análisis de costos corporativos. Revisemos tus flujos en 15 minutos.",
-        ctaBtn: "Agendar Auditoría de Flujos"
+        ctaTitle: "Definamos el alcance de tu flujo de trabajo.",
+        ctaDesc: "Experiencia en hospitalidad multi-local en EE. UU. (15+ locales, 10+ implementaciones mensuales de QuickBooks) y análisis de costos corporativos. Agenda una llamada de 15 minutos para revisar tu entorno actual y definir los siguientes pasos.",
+        ctaBtn: "Agendar Llamada de Alcance (15 min)"
       }
     };
 
